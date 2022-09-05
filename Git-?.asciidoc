@@ -1,0 +1,16 @@
+== Présentation ==
+
+Git est le système à la base du célèbre site web Github, le plus important hébergeur de code informatique.
+
+== Particularités techniques ==
+Dès le début, Git a été pensé dans le but de fonctionner de façon décentralisée. La décentralisation de Git a aussi beaucoup apporté au développement des logiciels libres, puisque le besoin de demander un compte sur un dépôt centralisé devient obsolète. Il suffit de ''forker'' un projet ou de le ''cloner'' pour commencer à travailler dessus (avec tout l'historique du projet en local) et ensuite de proposer sa contribution (''pull request'') au dépôt principal (mainteneur principal du projet).
+
+Les commandes essentielles pour commencer des projets Git: 
+Git add: La commande git add peut être utilisée pour ajouter des fichiers à l’index. 
+Git clone: La commande git clone est utilisée pour la vérification des dépôts. 
+Git commit: La commande git commit permet de valider les modifications apportées au HEAD. Notez que tout commit ne se fera pas dans le dépôt distant.
+Git push: Un simple push envoie les modifications locales apportées à la branche principale associée.
+Git Pull: Pour fusionner toutes les modifications présentes sur le dépôt distant dans le répertoire de travail local, la commande pull est utilisée. 
+
+D'autres commandes existent mais pour faciliter l'utilisation Github Desktop est parfait ! 
+https://desktop.github.com/
