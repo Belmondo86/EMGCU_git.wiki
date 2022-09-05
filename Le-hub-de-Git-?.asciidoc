@@ -1,5 +1,3 @@
-== Présentation ==
-
 Git est le système à la base du célèbre site web Github, le plus important hébergeur de code informatique.
 
 == Particularités techniques ==
